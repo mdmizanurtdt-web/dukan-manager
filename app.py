@@ -168,6 +168,12 @@ elif page == "Credit Book":
                 "Amount": f"{amt:.0f}",
                 "Total due": f"{total:.0f}"})
         show(lines)
+        with st.expander("Delete this customer"):
+            st.warning(f"All credit history of {who} will be removed.")
+            if st.checkbox("Yes, delete", key=f"dc{who}"):
+                if st.button("Delete customer"):
+                    db.execute("DELETE FROM baki WHERE customer=?", (who,))
+                    done("Customer deleted")
 
 # ---------- Reports ----------
 else:
