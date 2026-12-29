@@ -11,3 +11,17 @@ A simple shop management app built with Python, Streamlit and SQLite.
 ## How to run
     pip install -r requirements.txt
     python -m streamlit run app.py
+
+## Screenshots
+
+### Sales
+![Sales](sales.png)
+
+### Products & Stock
+![Products and Stock](products.png)
+
+### Credit Book
+![Credit Book](credit.png)
+
+### Reports
+![Reports](reports.png)
